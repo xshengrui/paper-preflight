@@ -1,0 +1,660 @@
+{
+  "schema": 2,
+  "responses": {
+    "crossref:10.1109/cvpr.2016.90": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Deep Residual Learning for Image Recognition",
+          "author": "He",
+          "year": "2016",
+          "years": [
+            "2016"
+          ],
+          "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "url": "https://doi.org/10.1109/cvpr.2016.90"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1109/cvpr.2015.7298594": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Going deeper with convolutions",
+          "author": "Szegedy",
+          "year": "2015",
+          "years": [
+            "2015"
+          ],
+          "journal": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "url": "https://doi.org/10.1109/cvpr.2015.7298594"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1109/iccv.2017.322": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Mask R-CNN",
+          "author": "He",
+          "year": "2017",
+          "years": [
+            "2017"
+          ],
+          "journal": "2017 IEEE International Conference on Computer Vision (ICCV)",
+          "url": "https://doi.org/10.1109/iccv.2017.322"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1109/cvpr.2016.91": {
+      "http": 200,
+      "records": [
+        {
+          "title": "You Only Look Once: Unified, Real-Time Object Detection",
+          "author": "Redmon",
+          "year": "2016",
+          "years": [
+            "2016"
+          ],
+          "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "url": "https://doi.org/10.1109/cvpr.2016.91"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.18653/v1/n19-1423": {
+      "http": 200,
+      "records": [
+        {
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "author": "Devlin",
+          "year": "2019",
+          "years": [
+            "2019"
+          ],
+          "journal": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)",
+          "url": "https://doi.org/10.18653/v1/n19-1423"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.18653/v1/p19-1285": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Transformer-XL: Attentive Language Models beyond a Fixed-Length Context",
+          "author": "Dai",
+          "year": "2019",
+          "years": [
+            "2019"
+          ],
+          "journal": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+          "url": "https://doi.org/10.18653/v1/p19-1285"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.18653/v1/2020.acl-main.703": {
+      "http": 200,
+      "records": [
+        {
+          "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+          "author": "Lewis",
+          "year": "2020",
+          "years": [
+            "2020"
+          ],
+          "journal": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+          "url": "https://doi.org/10.18653/v1/2020.acl-main.703"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.18653/v1/2020.acl-main.740": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Don’t Stop Pretraining: Adapt Language Models to Domains and Tasks",
+          "author": "Gururangan",
+          "year": "2020",
+          "years": [
+            "2020"
+          ],
+          "journal": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+          "url": "https://doi.org/10.18653/v1/2020.acl-main.740"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1109/34.192463": {
+      "http": 200,
+      "records": [
+        {
+          "title": "A theory for multiresolution signal decomposition: the wavelet representation",
+          "author": "Mallat",
+          "year": "1989",
+          "years": [
+            "1989"
+          ],
+          "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+          "url": "https://doi.org/10.1109/34.192463"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1109/tpami.2016.2577031": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+          "author": "Ren",
+          "year": "2017",
+          "years": [
+            "2017"
+          ],
+          "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+          "url": "https://doi.org/10.1109/tpami.2016.2577031"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1145/3065386": {
+      "http": 200,
+      "records": [
+        {
+          "title": "ImageNet classification with deep convolutional neural networks",
+          "author": "Krizhevsky",
+          "year": "2017",
+          "years": [
+            "2017"
+          ],
+          "journal": "Communications of the ACM",
+          "url": "https://doi.org/10.1145/3065386"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/nature14539": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Deep learning",
+          "author": "LeCun",
+          "year": "2015",
+          "years": [
+            "2015"
+          ],
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/nature14539"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1145/1390156.1390177": {
+      "http": 200,
+      "records": [
+        {
+          "title": "A unified architecture for natural language processing",
+          "author": "Collobert",
+          "year": "2008",
+          "years": [
+            "2008"
+          ],
+          "journal": "Proceedings of the 25th international conference on Machine learning - ICML '08",
+          "url": "https://doi.org/10.1145/1390156.1390177"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1162/neco.1997.9.8.1735": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Long Short-Term Memory",
+          "author": "Hochreiter",
+          "year": "1997",
+          "years": [
+            "1997"
+          ],
+          "journal": "Neural Computation",
+          "url": "https://doi.org/10.1162/neco.1997.9.8.1735"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1007/bf00994018": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Support-vector networks",
+          "author": "Cortes",
+          "year": "1995",
+          "years": [
+            "1995"
+          ],
+          "journal": "Machine Learning",
+          "url": "https://doi.org/10.1007/bf00994018"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1023/a:1010933404324": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Random Forests",
+          "author": "Breiman",
+          "year": "2001",
+          "years": [
+            "2001"
+          ],
+          "journal": "Machine Learning",
+          "url": "https://doi.org/10.1023/a%3A1010933404324"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1109/5.726791": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Gradient-based learning applied to document recognition",
+          "author": "Lecun",
+          "year": "1998",
+          "years": [
+            "1998"
+          ],
+          "journal": "Proceedings of the IEEE",
+          "url": "https://doi.org/10.1109/5.726791"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/nature14236": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Human-level control through deep reinforcement learning",
+          "author": "Mnih",
+          "year": "2015",
+          "years": [
+            "2015"
+          ],
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/nature14236"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/323533a0": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Learning representations by back-propagating errors",
+          "author": "Rumelhart",
+          "year": "1986",
+          "years": [
+            "1986"
+          ],
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/323533a0"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/s41586-021-03819-2": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Highly accurate protein structure prediction with AlphaFold",
+          "author": "Jumper",
+          "year": "2021",
+          "years": [
+            "2021"
+          ],
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/s41586-021-03819-2"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/nature16961": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Mastering the game of Go with deep neural networks and tree search",
+          "author": "Silver",
+          "year": "2016",
+          "years": [
+            "2016"
+          ],
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/nature16961"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1126/science.1127647": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Reducing the Dimensionality of Data with Neural Networks",
+          "author": "Hinton",
+          "year": "2006",
+          "years": [
+            "2006"
+          ],
+          "journal": "Science",
+          "url": "https://doi.org/10.1126/science.1127647"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/nature24270": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Mastering the game of Go without human knowledge",
+          "author": "Silver",
+          "year": "2017",
+          "years": [
+            "2017"
+          ],
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/nature24270"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1016/j.neunet.2014.09.003": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Deep learning in neural networks: An overview",
+          "author": "Schmidhuber",
+          "year": "2015",
+          "years": [
+            "2015"
+          ],
+          "journal": "Neural Networks",
+          "url": "https://doi.org/10.1016/j.neunet.2014.09.003"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1706.03762v1": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Attention Is All You Need",
+          "author": "Vaswani",
+          "year": "2017",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1706.03762v1",
+          "returned_id": "1706.03762v1"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1412.6980": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Adam: A Method for Stochastic Optimization",
+          "author": "Kingma",
+          "year": "2014",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1412.6980",
+          "returned_id": "1412.6980v9"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1512.03385": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Deep Residual Learning for Image Recognition",
+          "author": "He",
+          "year": "2015",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1512.03385",
+          "returned_id": "1512.03385v1"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1810.04805": {
+      "http": 200,
+      "records": [
+        {
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "author": "Devlin",
+          "year": "2018",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1810.04805",
+          "returned_id": "1810.04805v2"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1406.2661": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Generative Adversarial Networks",
+          "author": "Goodfellow",
+          "year": "2014",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1406.2661",
+          "returned_id": "1406.2661v1"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1502.03167": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "author": "Ioffe",
+          "year": "2015",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1502.03167",
+          "returned_id": "1502.03167v3"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1705.08039": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Poincaré Embeddings for Learning Hierarchical Representations",
+          "author": "Nickel",
+          "year": "2017",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1705.08039",
+          "returned_id": "1705.08039v2"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:1312.6114": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Auto-Encoding Variational Bayes",
+          "author": "Kingma",
+          "year": "2013",
+          "journal": "",
+          "url": "https://arxiv.org/abs/1312.6114",
+          "returned_id": "1312.6114v11"
+        }
+      ],
+      "total": 1
+    },
+    "arxiv:2106.09685": {
+      "http": 200,
+      "records": [
+        {
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "author": "Hu",
+          "year": "2021",
+          "journal": "",
+          "url": "https://arxiv.org/abs/2106.09685",
+          "returned_id": "2106.09685v2"
+        }
+      ],
+      "total": 1
+    },
+    "openalex:2008 visualizing data using t-sne": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Visualizing Data using t-SNE",
+          "author": "van der Maaten",
+          "year": "2008",
+          "journal": "Journal of Machine Learning Research",
+          "url": "https://openalex.org/W2187089797",
+          "work": "https://openalex.org/W2187089797"
+        }
+      ],
+      "total": 1
+    },
+    "openalex:2014 dropout: a simple way to prevent neural networks from overfitting": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Dropout: a simple way to prevent neural networks from overfitting",
+          "author": "Srivastava",
+          "year": "2014",
+          "journal": "Journal of Machine Learning Research",
+          "url": "https://openalex.org/W2095705004",
+          "work": "https://openalex.org/W2095705004"
+        }
+      ],
+      "total": 1
+    },
+    "openalex:2015 batch normalization: accelerating deep network training by reducing internal covariate shift": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "author": "Ioffe",
+          "year": "2015",
+          "journal": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arxiv.1502.03167",
+          "work": "https://openalex.org/W1836465849"
+        }
+      ],
+      "total": 1
+    },
+    "openalex:2017 attention is all you need": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Attention Is All You Need",
+          "author": "Vaswani",
+          "year": "2017",
+          "journal": "neural information processing systems",
+          "url": "https://doi.org/10.48550/arxiv.1706.03762",
+          "work": "https://openalex.org/W2626778328"
+        }
+      ],
+      "total": 1
+    },
+    "crossref:10.1038/nature14539.pdf": {
+      "http": 404
+    },
+    "openalex:2015 deep learning": {
+      "http": 200,
+      "records": [
+        {
+          "title": "Deep learning",
+          "author": "LeCun",
+          "year": "2015",
+          "journal": "Nature",
+          "url": "https://doi.org/10.1038/nature14539",
+          "work": "https://openalex.org/W2919115771"
+        },
+        {
+          "title": "Deep learning",
+          "author": "Rusk",
+          "year": "2015",
+          "journal": "Nature Methods",
+          "url": "https://doi.org/10.1038/nmeth.3707",
+          "work": "https://openalex.org/W4246020459"
+        },
+        {
+          "title": "Privacy-Preserving Deep Learning",
+          "author": "Shokri",
+          "year": "2015",
+          "journal": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+          "url": "https://doi.org/10.1145/2810103.2813687",
+          "work": "https://openalex.org/W2053637704"
+        },
+        {
+          "title": "Deep Learning",
+          "author": "Schmidhuber",
+          "year": "2015",
+          "journal": "Scholarpedia",
+          "url": "https://doi.org/10.4249/scholarpedia.32832",
+          "work": "https://openalex.org/W4246918423"
+        },
+        {
+          "title": "深層学習",
+          "author": "岡谷貴之著",
+          "year": "2015",
+          "journal": "",
+          "url": "https://openalex.org/W2616581569",
+          "work": "https://openalex.org/W2616581569"
+        },
+        {
+          "title": "Deep Learning in Drug Discovery",
+          "author": "Gawehn",
+          "year": "2015",
+          "journal": "Molecular Informatics",
+          "url": "https://doi.org/10.1002/minf.201501008",
+          "work": "https://openalex.org/W2213443318"
+        },
+        {
+          "title": "Deep Learning Face Attributes in the Wild",
+          "author": "Liu",
+          "year": "2015",
+          "journal": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+          "url": "https://doi.org/10.1109/iccv.2015.425",
+          "work": "https://openalex.org/W1834627138"
+        },
+        {
+          "title": "Deep learning and the information bottleneck principle",
+          "author": "Tishby",
+          "year": "2015",
+          "journal": "IEEE Information Theory Workshop (ITW)",
+          "url": "https://doi.org/10.1109/itw.2015.7133169",
+          "work": "https://openalex.org/W2096516049"
+        },
+        {
+          "title": "Deep learning for visual understanding: A review",
+          "author": "Guo",
+          "year": "2015",
+          "journal": "Neurocomputing",
+          "url": "https://doi.org/10.1016/j.neucom.2015.09.116",
+          "work": "https://openalex.org/W2176950688"
+        },
+        {
+          "title": "Deep Learning with Limited Numerical Precision",
+          "author": "Gupta",
+          "year": "2015",
+          "journal": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arxiv.1502.02551",
+          "work": "https://openalex.org/W2963374099"
+        }
+      ],
+      "total": 1104
+    }
+  }
+}

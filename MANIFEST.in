@@ -1,0 +1,8 @@
+include README_CN.md AUDIT_PREP.md
+recursive-include assets *.png
+recursive-include benchmark *.json *.md *.tex *.bib *.png *.jpg *.svg *.pdf *.py
+recursive-include examples *.bib *.json *.txt *.tsv
+recursive-include tests *.py
+recursive-include tools *.py
+include .github/workflows/ci.yml
+include skills/paper-preflight/SKILL.md

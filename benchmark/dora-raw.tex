@@ -1,0 +1,11 @@
+\begin{tabular}{ccccccccccccc}
+\toprule
+\textbf{Model} & \textbf{PEFT Method} & \# \textbf{Params (\%)} & \textbf{BoolQ} & \textbf{PIQA}&\textbf{SIQA}& \textbf{HellaSwag} & \textbf{WinoGrande}& \textbf{ARC-e} & \textbf{ARC-c} & \textbf{OBQA} & \textbf{Avg.} \\ \hline
+ChatGPT & - & - & 73.1 & 85.4 & 68.5 & 78.5 & 66.1 & 89.8 & 79.9 & 74.8 & 77.0 \\ \hline
+\multirow{6}{*}{LLaMA-7B}    & Prefix & 0.11 & 64.3 & 76.8 & 73.9 & 42.1 & 72.1 & 72.9 & 54.0 & 60.6 & 64.6 \\
+    & Series & 0.99 & 63.0 & 79.2 & 76.3 & 67.9 & 75.7 & 74.5 & 57.1 & 72.4 & 70.8 \\
+ & Parallel & 3.54 & 67.9 & 76.4 & 78.8 & 69.8 & 78.9 & 73.7 & 57.3 & 75.2 & 72.2 \\
+                                & LoRA & 0.83 & 68.9 & 80.7 & 77.4 & 78.1 & 78.8 & 77.8 & 61.3 & 74.8 & 74.7 \\
+                                 & $\text{\ours}^{\dagger}$~(Ours)  & 0.43 & 70.0 & 82.6 & 79.7 & 83.2 & 80.6 & 80.6 & 65.4 & 77.6 & \textbf{77.5} \\
+                                 & \ours~(Ours)  & 0.84 & 69.7 &	83.4 &	78.6 &	87.2 &	81.0 &	81.9 &	66.2 &	79.2 &	\textbf{78.4} \\ \hline
+\end{tabular}

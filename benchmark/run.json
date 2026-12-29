@@ -1,0 +1,296 @@
+{
+  "mode": "live",
+  "utc": "2026-12-27T12:00:13.892932+00:00",
+  "seconds": 78.29,
+  "python": "3.15.3",
+  "input_sha256": "8cff08f6e8bd99025e5fbdc8c241ffe9264138e505ff40ced5893b05f2394db5",
+  "attempts": [
+    {
+      "source": "crossref",
+      "key": "10.1109/cvpr.2016.90",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 1581
+    },
+    {
+      "source": "crossref",
+      "key": "10.1109/cvpr.2015.7298594",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 328
+    },
+    {
+      "source": "crossref",
+      "key": "10.1109/iccv.2017.322",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 339
+    },
+    {
+      "source": "crossref",
+      "key": "10.1109/cvpr.2016.91",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 335
+    },
+    {
+      "source": "crossref",
+      "key": "10.18653/v1/n19-1423",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 332
+    },
+    {
+      "source": "crossref",
+      "key": "10.18653/v1/p19-1285",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 304
+    },
+    {
+      "source": "crossref",
+      "key": "10.18653/v1/2020.acl-main.703",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 334
+    },
+    {
+      "source": "crossref",
+      "key": "10.18653/v1/2020.acl-main.740",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 333
+    },
+    {
+      "source": "crossref",
+      "key": "10.1109/34.192463",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 343
+    },
+    {
+      "source": "crossref",
+      "key": "10.1109/tpami.2016.2577031",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 333
+    },
+    {
+      "source": "crossref",
+      "key": "10.1145/3065386",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 346
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/nature14539",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 406
+    },
+    {
+      "source": "crossref",
+      "key": "10.1145/1390156.1390177",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 338
+    },
+    {
+      "source": "crossref",
+      "key": "10.1162/neco.1997.9.8.1735",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 335
+    },
+    {
+      "source": "crossref",
+      "key": "10.1007/bf00994018",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 328
+    },
+    {
+      "source": "crossref",
+      "key": "10.1023/a:1010933404324",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 333
+    },
+    {
+      "source": "crossref",
+      "key": "10.1109/5.726791",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 332
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/nature14236",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 354
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/323533a0",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 330
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/s41586-021-03819-2",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 395
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/nature16961",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 351
+    },
+    {
+      "source": "crossref",
+      "key": "10.1126/science.1127647",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 343
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/nature24270",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 370
+    },
+    {
+      "source": "crossref",
+      "key": "10.1016/j.neunet.2014.09.003",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 624
+    },
+    {
+      "source": "arxiv",
+      "key": "1706.03762v1",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 1420
+    },
+    {
+      "source": "arxiv",
+      "key": "1412.6980",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 256
+    },
+    {
+      "source": "arxiv",
+      "key": "1512.03385",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 269
+    },
+    {
+      "source": "arxiv",
+      "key": "1810.04805",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 277
+    },
+    {
+      "source": "arxiv",
+      "key": "1406.2661",
+      "attempt": 1,
+      "network_error": true,
+      "elapsed_ms": 8002
+    },
+    {
+      "source": "arxiv",
+      "key": "1406.2661",
+      "attempt": 2,
+      "http": 200,
+      "elapsed_ms": 3378
+    },
+    {
+      "source": "arxiv",
+      "key": "1502.03167",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 270
+    },
+    {
+      "source": "arxiv",
+      "key": "1705.08039",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 263
+    },
+    {
+      "source": "arxiv",
+      "key": "1312.6114",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 278
+    },
+    {
+      "source": "arxiv",
+      "key": "2106.09685",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 266
+    },
+    {
+      "source": "openalex",
+      "key": "2008 visualizing data using t-sne",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 1617
+    },
+    {
+      "source": "openalex",
+      "key": "2014 dropout: a simple way to prevent neural networks from overfitting",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 381
+    },
+    {
+      "source": "openalex",
+      "key": "2015 batch normalization: accelerating deep network training by reducing internal covariate shift",
+      "attempt": 1,
+      "http": 429,
+      "elapsed_ms": 292
+    },
+    {
+      "source": "openalex",
+      "key": "2015 batch normalization: accelerating deep network training by reducing internal covariate shift",
+      "attempt": 2,
+      "http": 200,
+      "elapsed_ms": 589
+    },
+    {
+      "source": "openalex",
+      "key": "2017 attention is all you need",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 496
+    },
+    {
+      "source": "crossref",
+      "key": "10.1038/nature14539.pdf",
+      "attempt": 1,
+      "http": 404,
+      "elapsed_ms": 325
+    },
+    {
+      "source": "openalex",
+      "key": "2015 deep learning",
+      "attempt": 1,
+      "http": 200,
+      "elapsed_ms": 542
+    }
+  ]
+}
