@@ -1,5 +1,7 @@
 # Paper Preflight
 
+[![CI](https://github.com/xshengrui/paper-preflight/actions/workflows/ci.yml/badge.svg)](https://github.com/xshengrui/paper-preflight/actions/workflows/ci.yml)
+
 **Catch AI-Hallucinated Citations** · Find double-blind leaks · Recheck LaTeX averages and bold scores · Check figure DPI and Type 3 fonts
 
 Run `paper-preflight check paper/ --strict --summary-only` before each submission. Your draft stays local by default. CI gets a repeatable exit code and a count of skipped checks.
@@ -24,6 +26,12 @@ Run `paper-preflight check paper/ --strict --summary-only` before each submissio
 ![Project files flow through blind, tables, figs and cite into one local report](assets/architecture.png)
 
 ## First run
+
+Install directly from GitHub with Git and pip.
+
+```sh
+pip install "git+https://github.com/xshengrui/paper-preflight.git"
+```
 
 From an extracted source archive, in a virtual environment, run the following commands. The first two checks pass. The last one deliberately finds a low-resolution JPEG and other seeded problems.
 

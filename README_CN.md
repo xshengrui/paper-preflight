@@ -1,5 +1,7 @@
 # Paper Preflight
 
+[![CI](https://github.com/xshengrui/paper-preflight/actions/workflows/ci.yml/badge.svg)](https://github.com/xshengrui/paper-preflight/actions/workflows/ci.yml)
+
 **揪出 AI 编造假引用** · 排查双盲身份泄露 · 复算 LaTeX 表格均值、核对加粗 · 检查配图 DPI 和 Type 3 字体
 
 投稿前运行 `paper-preflight check paper/ --strict --summary-only`。默认离线，未发表稿件留在本地。CI 可按退出码拦截问题，也能看到跳过了多少项检查。
@@ -24,6 +26,12 @@
 ![从投稿文件到四项检查和本地报告](assets/architecture.png)
 
 ## 从公开样例开始
+
+使用 Git 和 pip 从 GitHub 直接安装。
+
+```sh
+pip install "git+https://github.com/xshengrui/paper-preflight.git"
+```
 
 解压源码包，进入根目录并启用虚拟环境。前两项检查通过，最后的综合样例特意保留了低分辨率图片、身份泄漏等问题。
 
